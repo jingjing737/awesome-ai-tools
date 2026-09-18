@@ -189,6 +189,7 @@ $ dev selfupdate
 - [CapCut](https://capcut.com/) - AI video editor
 - [Descript](https://descript.com/) - Video editing with AI
 - [Runway](https://runwayml.com/) - Advanced video editing
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - MIT-licensed, local-first CLI and MCP toolkit for agent-driven video composition, editing and generation from editable plan.json timelines.
 
 ---
 
