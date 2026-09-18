@@ -287,6 +287,7 @@ $ dev selfupdate
 - [Mem](https://mem.ai/) - AI-powered notes
 - [Taskade](https://www.taskade.com/) - AI task management
 - [BeeHero](https://www.beehero.ai/) - AI project management
+- [Orkas](https://orkas.ai/?source=gh_jingjing) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ---
 
