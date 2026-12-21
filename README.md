@@ -124,6 +124,7 @@ $ dev selfupdate
 - [LM Studio](https://lmstudio.ai/) - Discover, download, and run LLMs
 - [text-generation-webui](https://github.com/oobabooga/text-generation-webui) - Web UI for LLMs
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - GGML LLM inference
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Chinese LLMs | 中文大模型
 - [通义千问 Qwen](https://tongyi.aliyun.com/) - Alibaba's LLM
