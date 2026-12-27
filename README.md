@@ -184,6 +184,7 @@ $ dev selfupdate
 - [HeyGen](https://heygen.com/) - AI video generation
 - [InVideo](https://invideo.io/) - AI video creation
 - [Veed.io](https://veed.io/) - Online video editor with AI
+- [LobbyClip](https://www.lobbyclip.com/) - Turns two photos into short Hotel Lobby-style AI duo videos / 两张照片生成双人短片
 
 ### Video Editing | 视频编辑
 - [CapCut](https://capcut.com/) - AI video editor
