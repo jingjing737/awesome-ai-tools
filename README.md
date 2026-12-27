@@ -219,6 +219,7 @@ $ dev selfupdate
 - [n8n](https://n8n.io/) - Workflow automation with AI
 - [Zapier](https://zapier.com/) - Connect AI to 5000+ apps
 - [Make](https://make.com/) - Scenario automation
+- [Sofia](https://www.sofia-post.com/en/ai-agents) - Draft social content from photos and schedule approved posts
 
 ### Agent Platforms | 代理平台
 - [OpenAI Assistants](https://platform.openai.com/docs/assistants) - OpenAI agents
